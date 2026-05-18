@@ -1,0 +1,9 @@
+2026-05-18 16:17:57,560 - WARNING - Op 2 controlada: El nombre y el email son obligatorios.
+2026-05-18 16:17:57,562 - ERROR - Error en RES-02: La duración debe ser un número entero mayor a cero.
+2026-05-18 16:17:57,563 - ERROR - Error en RES-04: El servicio 'Laptop HP' no tiene disponibilidad.
+2026-05-18 16:17:57,564 - ERROR - Error en RES-06: La duración debe ser un número entero mayor a cero.
+2026-05-18 18:11:54,279 - WARNING - Op 2 controlada: El nombre y el email son obligatorios.
+2026-05-18 18:16:15,688 - WARNING - Op 2 controlada: El nombre y el email son obligatorios.
+2026-05-18 18:16:15,688 - ERROR - Error en RES-02: La duración debe ser un número entero mayor a cero.
+2026-05-18 18:16:15,688 - ERROR - Error en RES-04: El servicio 'Laptop HP' no tiene disponibilidad.
+2026-05-18 18:16:15,689 - ERROR - Error en RES-06: La duración debe ser un número entero mayor a cero.
